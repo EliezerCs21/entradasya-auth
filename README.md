@@ -72,3 +72,5 @@ En el servidor Ubuntu corre como `entradasya@auth` (systemd). Cada push a `main`
 dispara el pipeline `.github/workflows/desplegar-auth.yml`. Logs: `journalctl -u entradasya@auth -f`.
 
 > Lo normal es preparar e iniciar todos los servicios juntos con los scripts de la carpeta `scripts/` (ver el README principal).
+
+prueba de pipelines
